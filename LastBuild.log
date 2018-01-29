@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.12.30.0" projectFile="D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Furcadia Framework Help.shfbproj" started="1/28/2018 5:35:30 PM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.12.30.0" projectFile="D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Furcadia Framework Help.shfbproj" started="1/28/2018 5:52:46 PM">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -11,6 +11,7 @@ Using framework reflection data for &#39;.NET Framework 4.6.1&#39; located in &#
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
 -------------------------------
 Clearing any prior web/markdown output...
+    Ignoring read-only/hidden file D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\.git
 </buildStep>
 <buildStep step="ValidatingDocumentationSources">
 Validating and copying documentation source information
@@ -28,16 +29,16 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0030
+    Last step completed in 00:00:00.0035
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0035
+    Last step completed in 00:00:00.0095
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 1/28/2018 5:35:32 PM.
+Build started 1/28/2018 5:52:48 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
@@ -54,12 +55,12 @@ GenerateRefInfo:
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateRefInfo.proj&quot; (default targets).
-    Last step completed in 00:00:01.2555
+    Last step completed in 00:00:02.4420
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - TransformManifest.proj]
-Build started 1/28/2018 5:35:33 PM.
+Build started 1/28/2018 5:52:51 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2017.12.30.0)
@@ -181,11 +182,11 @@ TransformManifest:
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\TransformManifest.proj&quot; (default targets).
-    Last step completed in 00:00:01.3641
+    Last step completed in 00:00:02.2034
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0647
+    Last step completed in 00:00:00.0807
 </buildStep>
 <buildStep step="CopyConceptualContent">
 Copying conceptual content...
@@ -287,29 +288,29 @@ Generating conceptual topic files
     D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Content\VersionHistory\VersionHistory.aml -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\ddueXml\4340cd61-7802-4111-a144-fc835a39faf6.xml
     Parsing topic file &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Content\VersionHistory\V2.1.x.aml&#39;
     D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Content\VersionHistory\V2.1.x.aml -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\ddueXml\4eecd606-d5e8-464b-9b2e-8a2bfac50c0a.xml
-    Last step completed in 00:00:00.8001
+    Last step completed in 00:00:00.6051
 </buildStep>
 <buildStep step="CreateConceptualTopicConfigs">
 Creating conceptual topic configuration files...
     Companion files
     _ContentMetadata_.xml
     Merging topic IDs into manifest.xml
-    Last step completed in 00:00:00.0231
+    Last step completed in 00:00:00.0276
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\icons\Help.png -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\icons\Help.png
-    Last step completed in 00:00:00.0055
+    Last step completed in 00:00:00.0065
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
     Loading site map &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Site Map1.sitemap&#39;
-    Last step completed in 00:00:00.0025
+    Last step completed in 00:00:00.0075
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 1/28/2018 5:35:35 PM.
+Build started 1/28/2018 5:52:54 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2017.12.30.0)
@@ -318,12 +319,12 @@ GenerateIntermediateTOC:
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateIntermediateTOC.proj&quot; (default targets).
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.4433
+    Last step completed in 00:00:00.5790
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.1770
+    Last step completed in 00:00:00.2371
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -344,12 +345,12 @@ D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\sandcastle.co
     Skipping component &#39;Reflection Index Data (ESENT Cache)&#39;, not used in conceptual build
     Replaced configuration for &#39;Resolve Reference Links Component&#39; (instance 1) with configuration for &#39;Resolve Reference Links (ESENT Cache)&#39;
     Skipping component &#39;Comments Index Data (ESENT Cache)&#39;, not used in conceptual build
-    Last step completed in 00:00:00.0281
+    Last step completed in 00:00:00.0236
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - BuildTopics.proj]
-Build started 1/28/2018 5:35:36 PM.
+Build started 1/28/2018 5:52:54 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
 BuildTopics:
   BuildAssembler (v2017.12.30.0)
@@ -1165,11 +1166,11 @@ BuildAssembler : warning : ShowMissingComponent: [G:Furcadia.Drawing] Missing &l
   ESentCopyFromIndexComponent: &quot;comments&quot; highest ESENT local cache flush count: 0.  Highest ESENT current local cache usage: 23 of 2500.
   ESentCopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 1 of 30.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj&quot; (default targets).
-    Last step completed in 00:00:08.9315
+    Last step completed in 00:00:09.1966
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0080
+    Last step completed in 00:00:00.0100
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -1214,15 +1215,15 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1875
+    Last step completed in 00:00:00.2106
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0010
+    Last step completed in 00:00:00.0005
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0005
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
@@ -1234,15 +1235,15 @@ Generating markdown content...
   Copied 500 files
   Copied 1000 files
   Finished copying 1278 files
-    Last step completed in 00:00:04.5639
+    Last step completed in 00:00:03.7810
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.7640
+    Last step completed in 00:00:00.7327
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 1/28/2018 5:35:50 PM.  Total time: 00:00:20.2742
+Build completed successfully at 1/28/2018 5:53:08 PM.  Total time: 00:00:21.7076
 
 </buildStep>
 </shfbBuild>
