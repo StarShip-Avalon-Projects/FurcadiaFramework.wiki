@@ -28,4 +28,4 @@ Anyone is welcome to contribute to this project. Our aim is to support the commu
 
 
 #### Other Resources
-<a href="1711b873-c91f-4780-8e67-6c39206cb317.md">BugTraq (Bug Reports)</a><br /><a href="64d441eb-864b-4f9e-994f-2d87632ea597.md">About</a><br /><a href="4340cd61-7802-4111-a144-fc835a39faf6.md">VersionHistory</a><br />
+<a href="1711b873-c91f-4780-8e67-6c39206cb317">BugTraq (Bug Reports)</a><br /><a href="64d441eb-864b-4f9e-994f-2d87632ea597">About</a><br /><a href="4340cd61-7802-4111-a144-fc835a39faf6">VersionHistory</a><br />
