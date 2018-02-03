@@ -5,7 +5,7 @@ Personal settings path - contains all the Furcadia settings for each user that u
 
  Default (VISTA+): %USERPROFILE%\Local\AppData\Dragon's Eye Productions\Furcadia
 
-**Namespace:**&nbsp;<a href="N_Furcadia_IO">Furcadia.IO</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_IO">Furcadia.IO</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

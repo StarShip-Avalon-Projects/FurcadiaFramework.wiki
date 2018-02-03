@@ -3,7 +3,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 \[Missing <summary> documentation for "M:Furcadia.Logging.Logger.Error``1(System.Object,System.String)"\]
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Logging">Furcadia.Logging</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Logging">Furcadia.Logging</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

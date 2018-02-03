@@ -14,7 +14,7 @@ Part3: This Class Links loosely to the GUI
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Furcadia_Net_NetProxy">Furcadia.Net.NetProxy</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Furcadia.Net.Proxy.ProxySession<br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
@@ -98,15 +98,13 @@ When set, a <a href="http://msdn2.microsoft.com/en-us/library/saba8ksx" target="
 <a href="#proxysession-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_ClientDisconnect">ClientDisconnect</a></td><td>
-Disconnect from the Furcadia client
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_CloseClient">CloseClient</a></td><td>
-Disconnects the furcadia client and Closes the application
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Proxy_ProxySession_Connect">Connect</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Proxy_ProxySession_Connect">Connect</a></td><td>
 Connect the Proxy to the Furcadia Game server
- (Overrides <a href="M_Furcadia_Net_NetProxy_Connect">NetProxy.Connect()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_Disconnect">Disconnect</a></td><td>
-Disconnect from the Furcadia gameserver and Furcadia client
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Proxy_ProxySession_Dispose">Dispose</a></td><td>
+ (Overrides <a href="M_Furcadia_Net_NetProxy_Connect">NetProxy.Connect()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_DisconnectClientStream">DisconnectClientStream</a></td><td>
+Disconnect from the Furcadia client
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Proxy_ProxySession_DisconnectServerAndClientStreams">DisconnectServerAndClientStreams</a></td><td>
+Disconnect from Furcadia and notify delegates.
+ (Overrides <a href="M_Furcadia_Net_NetProxy_DisconnectServerAndClientStreams">NetProxy.DisconnectServerAndClientStreams()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Proxy_ProxySession_Dispose">Dispose</a></td><td>
 implementation of Dispose pattern callable by consumers.
  (Overrides <a href="M_Furcadia_Net_NetProxy_Dispose">NetProxy.Dispose()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.

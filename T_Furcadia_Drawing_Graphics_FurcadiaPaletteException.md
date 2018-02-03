@@ -6,7 +6,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">System.Exception</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/ww58ded5" target="_blank">System.ApplicationException</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Furcadia.Drawing.Graphics.FurcadiaPaletteException<br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Drawing_Graphics">Furcadia.Drawing.Graphics</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Drawing_Graphics">Furcadia.Drawing.Graphics</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

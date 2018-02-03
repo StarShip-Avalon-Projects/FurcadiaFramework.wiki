@@ -3,7 +3,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 \[Missing <summary> documentation for "M:Furcadia.Text.Base220.op_Implicit(System.Int32)~Furcadia.Text.Base220"\]
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Text">Furcadia.Text</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Text">Furcadia.Text</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

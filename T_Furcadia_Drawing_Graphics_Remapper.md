@@ -6,7 +6,7 @@ Remap colors
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Furcadia.Drawing.Graphics.Remapper<br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Drawing_Graphics">Furcadia.Drawing.Graphics</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Drawing_Graphics">Furcadia.Drawing.Graphics</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

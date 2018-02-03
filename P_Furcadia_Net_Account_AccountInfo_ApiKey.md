@@ -5,7 +5,7 @@ Furcadia API Key
 See remarks for DEP/CS NDA
 
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Account">Furcadia.Net.Account</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Account">Furcadia.Net.Account</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

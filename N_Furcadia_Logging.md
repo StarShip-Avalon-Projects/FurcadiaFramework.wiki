@@ -5,7 +5,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 
 ## Classes
-&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_ConsoleLogOutput">ConsoleLogOutput</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_FileLogger">FileLogger</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_Logger">Logger</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_MultiLogOutput">MultiLogOutput</a></td><td>
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_ConsoleLogOutput">ConsoleLogOutput</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_FileLogOutput">FileLogOutput</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_Logger">Logger</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Logging_MultiLogOutput">MultiLogOutput</a></td><td>
 Multi log output</td></tr></table>
 
 ## Structures

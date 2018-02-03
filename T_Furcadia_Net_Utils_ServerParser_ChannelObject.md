@@ -6,7 +6,7 @@ Base Server Instruction object for Channel Processing
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ServerParser_BaseServerInstruction">Furcadia.Net.Utils.ServerParser.BaseServerInstruction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Furcadia.Net.Utils.ServerParser.ChannelObject<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ServerParser_DiceRolls">Furcadia.Net.Utils.ServerParser.DiceRolls</a><br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

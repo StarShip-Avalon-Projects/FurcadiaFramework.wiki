@@ -1,60 +1,45 @@
 # Variable.Clone Method 
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "M:Furcadia.Net.Web.Variable.Clone(System.Boolean)"\]
+\[Missing <summary> documentation for "M:Furcadia.Net.Web.Variable.Clone"\]
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Web">Furcadia.Net.Web</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Web">Furcadia.Net.Web</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public Variable Clone(
-	bool asConstant = false
-)
+public Variable Clone()
 ```
 
 **VB**<br />
 ``` VB
-Public Function Clone ( 
-	Optional asConstant As Boolean = false
-) As Variable
+Public Function Clone As Variable
 ```
 
 **VB Usage**<br />
 ``` VB Usage
 Dim instance As Variable
-Dim asConstant As Boolean
 Dim returnValue As Variable
 
-returnValue = instance.Clone(asConstant)
+returnValue = instance.Clone()
 ```
 
 **C++**<br />
 ``` C++
 public:
-Variable^ Clone(
-	bool asConstant = false
-)
+Variable^ Clone()
 ```
 
 **F#**<br />
 ``` F#
-member Clone : 
-        ?asConstant : bool 
-(* Defaults:
-        let _asConstant = defaultArg asConstant false
-*)
--> Variable 
+member Clone : unit -> Variable 
 
 ```
 
 
-#### Parameters
-&nbsp;<dl><dt>asConstant (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Clone as Constant</dd></dl>
-
 #### Return Value
-Type: <a href="T_Furcadia_Net_Web_Variable">Variable</a><br />\[Missing <returns> documentation for "M:Furcadia.Net.Web.Variable.Clone(System.Boolean)"\]
+Type: <a href="T_Furcadia_Net_Web_Variable">Variable</a><br />\[Missing <returns> documentation for "M:Furcadia.Net.Web.Variable.Clone"\]
 
 ## See Also
 

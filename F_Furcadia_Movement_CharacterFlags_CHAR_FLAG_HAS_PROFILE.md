@@ -5,7 +5,7 @@ Character has a Web Profile page.
 As of Furcadia V31 This is not yet used
 
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Movement">Furcadia.Movement</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Movement">Furcadia.Movement</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

@@ -1,38 +1,37 @@
-# NetProxy.CloseClient Method 
+# NetProxy.CloseFurcadiaClient Method 
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
 Disconnects the furcadia client and Closes the application
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public void CloseClient()
+public static void CloseFurcadiaClient()
 ```
 
 **VB**<br />
 ``` VB
-Public Sub CloseClient
+Public Shared Sub CloseFurcadiaClient
 ```
 
 **VB Usage**<br />
 ``` VB Usage
-Dim instance As NetProxy
 
-instance.CloseClient()
+NetProxy.CloseFurcadiaClient()
 ```
 
 **C++**<br />
 ``` C++
 public:
-void CloseClient()
+static void CloseFurcadiaClient()
 ```
 
 **F#**<br />
 ``` F#
-member CloseClient : unit -> unit 
+static member CloseFurcadiaClient : unit -> unit 
 
 ```
 

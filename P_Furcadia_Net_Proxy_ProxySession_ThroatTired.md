@@ -5,7 +5,7 @@ ServerQueue Throat Tired Mode
 When set, a <a href="http://msdn2.microsoft.com/en-us/library/saba8ksx" target="_blank">Timer</a> is created to make us wait till the time is clear to resume.
 
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

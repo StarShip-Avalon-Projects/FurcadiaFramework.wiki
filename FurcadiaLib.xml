@@ -2899,21 +2899,21 @@
         </markup>
       </param>
     </member>
-    <member name="T:Furcadia.Logging.FileLogger">
+    <member name="T:Furcadia.Logging.FileLogOutput">
       <summary>
         <markup>
           <include item="SMCMissingTag">
             <parameter>summary</parameter>
-            <parameter>T:Furcadia.Logging.FileLogger</parameter>
+            <parameter>T:Furcadia.Logging.FileLogOutput</parameter>
           </include>
         </markup>
       </summary>
     </member>
-    <member name="M:Furcadia.Logging.FileLogger.#ctor(Furcadia.Logging.Level)">
+    <member name="M:Furcadia.Logging.FileLogOutput.#ctor(Furcadia.Logging.Level)">
       <summary>
         <markup>
           <include item="SMCAutoDocConstructor">
-            <parameter>Furcadia.Logging.FileLogger</parameter>
+            <parameter>Furcadia.Logging.FileLogOutput</parameter>
           </include>
         </markup>
       </summary>
@@ -2922,17 +2922,17 @@
           <include item="SMCMissingParamTag">
             <parameter>param</parameter>
             <parameter>level</parameter>
-            <parameter>M:Furcadia.Logging.FileLogger.#ctor(Furcadia.Logging.Level)</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.#ctor(Furcadia.Logging.Level)</parameter>
           </include>
         </markup>
       </param>
     </member>
-    <member name="M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)">
+    <member name="M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)">
       <summary>
         <markup>
           <include item="SMCMissingTag">
             <parameter>summary</parameter>
-            <parameter>M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)</parameter>
           </include>
         </markup>
       </summary>
@@ -2941,7 +2941,7 @@
           <include item="SMCMissingParamTag">
             <parameter>param</parameter>
             <parameter>msg</parameter>
-            <parameter>M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)</parameter>
           </include>
         </markup>
       </param>
@@ -2949,29 +2949,88 @@
         <markup>
           <include item="SMCMissingTag">
             <parameter>returns</parameter>
-            <parameter>M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)</parameter>
           </include>
         </markup>
       </returns>
     </member>
-    <member name="M:Furcadia.Logging.FileLogger.Log(Furcadia.Logging.LogMessage)">
+    <member name="M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)">
       <summary>
         <markup>
           <include item="SMCMissingTag">
             <parameter>summary</parameter>
-            <parameter>M:Furcadia.Logging.FileLogger.Log(Furcadia.Logging.LogMessage)</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)</parameter>
           </include>
         </markup>
       </summary>
-      <param name="logMsg">
+      <param name="other">
         <markup>
           <include item="SMCMissingParamTag">
             <parameter>param</parameter>
-            <parameter>logMsg</parameter>
-            <parameter>M:Furcadia.Logging.FileLogger.Log(Furcadia.Logging.LogMessage)</parameter>
+            <parameter>other</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)</parameter>
           </include>
         </markup>
       </param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:Furcadia.Logging.FileLogOutput.Equals(System.Object)">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.Equals(System.Object)</parameter>
+          </include>
+        </markup>
+      </summary>
+      <param name="obj">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>obj</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.Equals(System.Object)</parameter>
+          </include>
+        </markup>
+      </param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.Equals(System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:Furcadia.Logging.FileLogOutput.GetHashCode">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.GetHashCode</parameter>
+          </include>
+        </markup>
+      </summary>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Logging.FileLogOutput.GetHashCode</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:Furcadia.Logging.FileLogOutput.Log(Furcadia.Logging.LogMessage)">
+      <summary>
+            Logs the specified log message to the file.
+            </summary>
+      <param name="logMsg">The log MSG.</param>
     </member>
     <member name="T:Furcadia.Logging.ILogOutput">
       <summary>
@@ -3712,6 +3771,33 @@
         </markup>
       </summary>
     </member>
+    <member name="M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)</parameter>
+          </include>
+        </markup>
+      </summary>
+      <param name="other">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>other</parameter>
+            <parameter>M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)</parameter>
+          </include>
+        </markup>
+      </param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
     <member name="M:Furcadia.Logging.LogMessage.Equals(System.Object)">
       <summary>
             Determines whether the specified <see cref="T:System.Object" />, is equal to this instance.
@@ -3768,11 +3854,21 @@
     </member>
     <member name="M:Furcadia.Logging.LogMessage.GetHashCode">
       <summary>
-            Returns a hash code for this instance.
-            </summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>M:Furcadia.Logging.LogMessage.GetHashCode</parameter>
+          </include>
+        </markup>
+      </summary>
       <returns>
-            A hash code for this instance, suitable for use in hashing algorithms and data structures like a hash table.
-            </returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Logging.LogMessage.GetHashCode</parameter>
+          </include>
+        </markup>
+      </returns>
     </member>
     <member name="P:Furcadia.Logging.LogMessage.IsSpam">
       <summary>
@@ -4439,11 +4535,6 @@
             Expects a return value.
             </summary>
     </member>
-    <member name="M:Furcadia.Net.NetProxy.ClientDisconnect">
-      <summary>
-            Disconnect from the Furcadia client
-            </summary>
-    </member>
     <member name="E:Furcadia.Net.NetProxy.ClientDisconnected">
       <summary>
             This is triggered when the Client Disconnects
@@ -4454,7 +4545,7 @@
             Occurs when the furcadia client exits.
             </summary>
     </member>
-    <member name="M:Furcadia.Net.NetProxy.CloseClient">
+    <member name="M:Furcadia.Net.NetProxy.CloseFurcadiaClient">
       <summary>
              Disconnects the furcadia client and Closes the application
             </summary>
@@ -4479,7 +4570,12 @@
             Gets the current connection attempt.
             </summary>
     </member>
-    <member name="M:Furcadia.Net.NetProxy.Disconnect">
+    <member name="M:Furcadia.Net.NetProxy.DisconnectClientStream">
+      <summary>
+            Disconnect from the Furcadia client
+            </summary>
+    </member>
+    <member name="M:Furcadia.Net.NetProxy.DisconnectServerAndClientStreams">
       <summary>
             Disconnect from the Furcadia gameserver and Furcadia client
             </summary>
@@ -5668,16 +5764,7 @@
       <summary>
             Determines whether the specified <see cref="T:System.Object" />, is equal to this instance.
             </summary>
-      <param name="other">The <see cref="T:System.Object" /> to compare with this instance.</param>
-      <param name="obj">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>obj</parameter>
-            <parameter>M:Furcadia.Net.DreamInfo.Dream.Equals(System.Object)</parameter>
-          </include>
-        </markup>
-      </param>
+      <param name="obj">The <see cref="T:System.Object" /> to compare with this instance.</param>
       <returns>
         <c>true</c> if the specified <see cref="T:System.Object" /> is equal to this instance; otherwise, <c>false</c>.
             </returns>
@@ -6829,6 +6916,12 @@
             Defaults to "localhost'
             </summary>
     </member>
+    <member name="P:Furcadia.Net.Options.ProxyOptions.ResetSettingTime">
+      <summary>
+            time delay to reset furcadia settings when
+            the furcadia client is launched.
+            </summary>
+    </member>
     <member name="P:Furcadia.Net.Options.ProxyOptions.Standalone">
       <summary>
              Allow the connection to stay open after the client drops?
@@ -7215,6 +7308,11 @@
     <member name="P:Furcadia.Net.Proxy.ProxySession.ConnectedFurre">
       <summary>
             Connected Furre (Who we are)
+            </summary>
+    </member>
+    <member name="M:Furcadia.Net.Proxy.ProxySession.DisconnectServerAndClientStreams">
+      <summary>
+            Disconnect from Furcadia and notify delegates.
             </summary>
     </member>
     <member name="M:Furcadia.Net.Proxy.ProxySession.Dispose">
@@ -7785,6 +7883,11 @@
             update to library config file?
             </para></summary>
     </member>
+    <member name="P:Furcadia.Net.Utils.Utilities.GameServerPort">
+      <summary>
+            Default Game Server Port
+            </summary>
+    </member>
     <member name="P:Furcadia.Net.Utils.Utilities.GetEncoding">
       <summary>
             Master configuration set Encoders to Win 1252 encoding.
@@ -8345,12 +8448,57 @@
         </markup>
       </summary>
     </member>
-    <member name="M:Furcadia.Net.Web.Variable.Clone(System.Boolean)">
+    <member name="M:Furcadia.Net.Web.Variable.#ctor(System.String)">
+      <summary>
+        <markup>
+          <include item="SMCAutoDocConstructor">
+            <parameter>Furcadia.Net.Web.Variable</parameter>
+          </include>
+        </markup>
+      </summary>
+      <param name="name">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>name</parameter>
+            <parameter>M:Furcadia.Net.Web.Variable.#ctor(System.String)</parameter>
+          </include>
+        </markup>
+      </param>
+    </member>
+    <member name="M:Furcadia.Net.Web.Variable.#ctor(System.String,System.Object)">
+      <summary>
+        <markup>
+          <include item="SMCAutoDocConstructor">
+            <parameter>Furcadia.Net.Web.Variable</parameter>
+          </include>
+        </markup>
+      </summary>
+      <param name="name">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>name</parameter>
+            <parameter>M:Furcadia.Net.Web.Variable.#ctor(System.String,System.Object)</parameter>
+          </include>
+        </markup>
+      </param>
+      <param name="value">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>value</parameter>
+            <parameter>M:Furcadia.Net.Web.Variable.#ctor(System.String,System.Object)</parameter>
+          </include>
+        </markup>
+      </param>
+    </member>
+    <member name="M:Furcadia.Net.Web.Variable.Clone">
       <summary>
         <markup>
           <include item="SMCMissingTag">
             <parameter>summary</parameter>
-            <parameter>M:Furcadia.Net.Web.Variable.Clone(System.Boolean)</parameter>
+            <parameter>M:Furcadia.Net.Web.Variable.Clone</parameter>
           </include>
         </markup>
       </summary>
@@ -8359,7 +8507,7 @@
         <markup>
           <include item="SMCMissingTag">
             <parameter>returns</parameter>
-            <parameter>M:Furcadia.Net.Web.Variable.Clone(System.Boolean)</parameter>
+            <parameter>M:Furcadia.Net.Web.Variable.Clone</parameter>
           </include>
         </markup>
       </returns>
@@ -8761,41 +8909,23 @@
     </member>
     <member name="M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)">
       <summary>
-            Retriev Account information from the Furcadia Log-On server
+            Sends the post data request to a web server.
             </summary>
-      <param name="u">
-            Account E-mail address
-            </param>
-      <param name="p">
-            Account Password
-            </param>
-      <param name="k">
-            API Key
-            </param>
-      <param name="LoginUrl">
-            Login Server URL
-            </param>
-      <param name="PostData">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>PostData</parameter>
-            <parameter>M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)</parameter>
-          </include>
-        </markup>
-      </param>
-      <param name="url">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>url</parameter>
-            <parameter>M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)</parameter>
-          </include>
-        </markup>
-      </param>
+      <param name="PostData">The post data.</param>
+      <param name="url">The URL.</param>
       <returns>
-            Furcadia Account information including Characters and thier costumes
-            </returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:Furcadia.Net.Web.WebRequests.UserAgent">
+      <summary>
+            Gets or sets the user agent.
+            </summary>
     </member>
     <member name="T:Furcadia.Net.Web.WebUtils">
       <summary>
@@ -8804,22 +8934,9 @@
     </member>
     <member name="M:Furcadia.Net.Web.WebUtils.PrepWebData(System.Collections.Generic.List{Furcadia.Net.Web.IVariable})">
       <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>M:Furcadia.Net.Web.WebUtils.PrepWebData(System.Collections.Generic.List{Furcadia.Net.Web.IVariable})</parameter>
-          </include>
-        </markup>
-      </summary>
-      <param name="list">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>list</parameter>
-            <parameter>M:Furcadia.Net.Web.WebUtils.PrepWebData(System.Collections.Generic.List{Furcadia.Net.Web.IVariable})</parameter>
-          </include>
-        </markup>
-      </param>
+            Preps the web data.
+            </summary>
+      <param name="list">The list.</param>
       <returns>
         <markup>
           <include item="SMCMissingTag">
@@ -10707,13 +10824,8 @@
     </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.DescFilter">
       <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>F:Furcadia.Text.FurcadiaMarkup.DescFilter</parameter>
-          </include>
-        </markup>
-      </summary>
+            The desc filter
+            </summary>
     </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.DescTagRegex">
       <summary>
@@ -10722,13 +10834,8 @@
     </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.DiceFilter">
       <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>F:Furcadia.Text.FurcadiaMarkup.DiceFilter</parameter>
-          </include>
-        </markup>
-      </summary>
+            The dice filter
+            </summary>
     </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.EmoteRegexFilter">
       <summary>
@@ -10799,6 +10906,16 @@
             Regex for working with HTML URLS
             </summary>
     </member>
+    <member name="F:Furcadia.Text.FurcadiaMarkup.UrlRegex">
+      <summary>
+            Dream Urls
+            </summary>
+    </member>
+    <member name="F:Furcadia.Text.FurcadiaMarkup.URLRegex">
+      <summary>
+            Dream Url regex
+            </summary>
+    </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.WhisperRegex">
       <summary>
         <markup>
@@ -10811,13 +10928,8 @@
     </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.YouEatCookieFilter">
       <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>F:Furcadia.Text.FurcadiaMarkup.YouEatCookieFilter</parameter>
-          </include>
-        </markup>
-      </summary>
+            You eat cookie filter
+            </summary>
     </member>
     <member name="F:Furcadia.Text.FurcadiaMarkup.YouSayFilter">
       <summary>

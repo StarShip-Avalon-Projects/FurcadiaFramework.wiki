@@ -8,7 +8,7 @@ E-Mail and password based accounts.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Furcadia.Net.Account.AccountInfo<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Furcadia_Net_Account_CharacterInfo">Furcadia.Net.Account.CharacterInfo</a><br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Account">Furcadia.Net.Account</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Account">Furcadia.Net.Account</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

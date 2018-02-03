@@ -18,7 +18,8 @@ Game server TCP Port
 Localhost TCP port</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_ProxyHost">ProxyHost</a></td><td>
 Host name or IP Address for the proxy server 
 
- Defaults to "localhost'</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_Standalone">Standalone</a></td><td>
+ Defaults to "localhost'</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_ResetSettingTime">ResetSettingTime</a></td><td>
+time delay to reset furcadia settings when the furcadia client is launched.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_Standalone">Standalone</a></td><td>
 Allow the connection to stay open after the client drops?</td></tr></table>&nbsp;
 <a href="#proxyoptions-properties">Back to Top</a>
 

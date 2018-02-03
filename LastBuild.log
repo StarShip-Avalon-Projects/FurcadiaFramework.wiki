@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.12.30.0" projectFile="D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Furcadia Framework Help.shfbproj" started="1/28/2018 6:04:09 PM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.12.30.2" projectFile="D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Furcadia Framework Help.shfbproj" started="2/2/2018 6:27:56 PM">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -19,60 +19,60 @@ Source: D:\ff3pp\Furcadia Frame Work for Third Party Programs\furclib\FurcadiaLi
     Found project &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\furclib\FurcadiaLib.csproj&#39;
 
 Parsing project files
-    Found assembly &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\FurcLib\..\Build\Debug\FurcadiaLib.dll&#39;
+    Found assembly &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\furclib\..\Build\Release\FurcadiaLib.dll&#39;
 
 References to include (excluding framework assemblies):
     None
 
 Copying XML comments files
-    D:\ff3pp\Furcadia Frame Work for Third Party Programs\FurcLib\..\Build\Debug\FurcadiaLib.XML -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\FurcadiaLib.XML
+    D:\ff3pp\Furcadia Frame Work for Third Party Programs\furclib\..\Build\Release\FurcadiaLib.xml -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\FurcadiaLib.xml
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0045
+    Last step completed in 00:00:00.0140
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0045
+    Last step completed in 00:00:00.0125
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 1/28/2018 6:04:12 PM.
+Build started 2/2/2018 6:27:59 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
 GenerateRefInfo:
-  MRefBuilder (v2017.12.30.0)
+  MRefBuilder (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   No source code context base path specified.  Source context information is unavailable.
   Loaded 1 assemblies for reflection and 1 dependency assemblies.
-  Wrote information on 20 namespaces, 116 types, and 835 members
+  Wrote information on 20 namespaces, 116 types, and 847 members
   Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
-  XslTransform (v2017.12.30.0)
+  XslTransform (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateRefInfo.proj&quot; (default targets).
-    Last step completed in 00:00:02.2069
+    Last step completed in 00:00:01.6951
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - TransformManifest.proj]
-Build started 1/28/2018 6:04:14 PM.
+Build started 2/2/2018 6:28:00 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
-  XslTransform (v2017.12.30.0)
+  XslTransform (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
   Copying file from &quot;reflection.xml&quot; to &quot;reflection.ungrouped&quot;.
-  AddNamespaceGroups (v2017.12.30.0)
+  AddNamespaceGroups (v2017.12.30.2)
   Copyright c 2006-2017, Eric Woodruff, All Rights Reserved
   Added 3 namespace group entries
   Copying file from &quot;reflection.xml&quot; to &quot;reflection.nofilenames&quot;.
-  XslTransform (v2017.12.30.0)
+  XslTransform (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
@@ -92,10 +92,12 @@ TransformManifest:
     Unique name M_Furcadia_IO_IniFile_RemoveSection_1 generated for M:Furcadia.IO.IniFile.RemoveSection(System.String)
     Unique name M_Furcadia_IO_IniFile_IniSection_RemoveKey_1 generated for M:Furcadia.IO.IniFile.IniSection.RemoveKey(System.String)
     Unique name M_Furcadia_IO_Paths__ctor_1 generated for M:Furcadia.IO.Paths.#ctor(System.String)
+    Unique name M_Furcadia_Logging_FileLogOutput_Equals_1 generated for M:Furcadia.Logging.FileLogOutput.Equals(System.Object)
     Unique name M_Furcadia_Logging_Logger_Assert_1 generated for M:Furcadia.Logging.Logger.Assert(System.Func{System.Boolean},System.String)
     Unique name M_Furcadia_Logging_Logger_Assert__1_1 generated for M:Furcadia.Logging.Logger.Assert``1(System.Func{System.Boolean},System.String)
     Unique name M_Furcadia_Logging_Logger_Fails_1 generated for M:Furcadia.Logging.Logger.Fails(System.Func{System.Boolean},System.String)
     Unique name M_Furcadia_Logging_Logger_Fails__1_1 generated for M:Furcadia.Logging.Logger.Fails``1(System.Func{System.Boolean},System.String)
+    Unique name M_Furcadia_Logging_LogMessage_Equals_1 generated for M:Furcadia.Logging.LogMessage.Equals(System.Object)
     Unique name M_Furcadia_Movement_ColorString__ctor_1 generated for M:Furcadia.Movement.ColorString.#ctor(System.String)
     Unique name M_Furcadia_Net_INetMessage_Write_1 generated for M:Furcadia.Net.INetMessage.Write(System.String)
     Unique name M_Furcadia_Net_NetClientEventArgs__ctor_1 generated for M:Furcadia.Net.NetClientEventArgs.#ctor(Furcadia.Net.ConnectionPhase,System.String)
@@ -143,6 +145,7 @@ TransformManifest:
     Unique name M_Furcadia_Net_Utils_ServerParser_BaseServerInstruction__ctor_1 generated for M:Furcadia.Net.Utils.ServerParser.BaseServerInstruction.#ctor(System.String)
     Unique name M_Furcadia_Net_Utils_ServerParser_DreamBookmark__ctor_1 generated for M:Furcadia.Net.Utils.ServerParser.DreamBookmark.#ctor(System.String)
     Unique name M_Furcadia_Net_Utils_ServerParser_LoadDream__ctor_1 generated for M:Furcadia.Net.Utils.ServerParser.LoadDream.#ctor(System.String)
+    Unique name M_Furcadia_Net_Web_Variable__ctor_1 generated for M:Furcadia.Net.Web.Variable.#ctor(System.String,System.Object)
     Unique name M_Furcadia_Net_Web_Variable_Equals_1 generated for M:Furcadia.Net.Web.Variable.Equals(System.Object)
     Unique name M_Furcadia_Net_Web_Variable_op_Addition_1 generated for M:Furcadia.Net.Web.Variable.op_Addition(Furcadia.Net.Web.Variable,System.String)
     Unique name M_Furcadia_Net_Web_Variable_op_Implicit_1 generated for M:Furcadia.Net.Web.Variable.op_Implicit(Furcadia.Net.Web.Variable)~System.Double
@@ -177,16 +180,16 @@ TransformManifest:
     Unique name M_Furcadia_Text_Settings__ctor_1 generated for M:Furcadia.Text.Settings.#ctor(Furcadia.Net.Options.ProxyOptions)
     Unique name M_Furcadia_Utils_IOPermissions_HasAccess_1 generated for M:Furcadia.Utils.IOPermissions.HasAccess(System.IO.FileInfo)
     Unique name M_Furcadia_Utils_IOPermissions_HasAccess_2 generated for M:Furcadia.Utils.IOPermissions.HasAccess(System.String)
-  XslTransform (v2017.12.30.0)
+  XslTransform (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\TransformManifest.proj&quot; (default targets).
-    Last step completed in 00:00:01.4222
+    Last step completed in 00:00:01.7482
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0642
+    Last step completed in 00:00:00.0797
 </buildStep>
 <buildStep step="CopyConceptualContent">
 Copying conceptual content...
@@ -288,43 +291,43 @@ Generating conceptual topic files
     D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Content\VersionHistory\VersionHistory.aml -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\ddueXml\4340cd61-7802-4111-a144-fc835a39faf6.xml
     Parsing topic file &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Content\VersionHistory\V2.1.x.aml&#39;
     D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Content\VersionHistory\V2.1.x.aml -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\ddueXml\4eecd606-d5e8-464b-9b2e-8a2bfac50c0a.xml
-    Last step completed in 00:00:00.4352
+    Last step completed in 00:00:00.4307
 </buildStep>
 <buildStep step="CreateConceptualTopicConfigs">
 Creating conceptual topic configuration files...
     Companion files
     _ContentMetadata_.xml
     Merging topic IDs into manifest.xml
-    Last step completed in 00:00:00.0206
+    Last step completed in 00:00:00.0471
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\icons\Help.png -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\icons\Help.png
-    Last step completed in 00:00:00.0050
+    Last step completed in 00:00:00.0075
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
     Loading site map &#39;D:\ff3pp\Furcadia Frame Work for Third Party Programs\Documentation\Furcadia Framework Help\Site Map1.sitemap&#39;
-    Last step completed in 00:00:00.0030
+    Last step completed in 00:00:00.0120
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 1/28/2018 6:04:15 PM.
+Build started 2/2/2018 6:28:03 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
-  XslTransform (v2017.12.30.0)
+  XslTransform (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\GenerateIntermediateTOC.proj&quot; (default targets).
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.4512
+    Last step completed in 00:00:00.4261
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.1845
+    Last step completed in 00:00:00.1730
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -345,15 +348,15 @@ D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\sandcastle.co
     Skipping component &#39;Reflection Index Data (ESENT Cache)&#39;, not used in conceptual build
     Replaced configuration for &#39;Resolve Reference Links Component&#39; (instance 1) with configuration for &#39;Resolve Reference Links (ESENT Cache)&#39;
     Skipping component &#39;Comments Index Data (ESENT Cache)&#39;, not used in conceptual build
-    Last step completed in 00:00:00.0316
+    Last step completed in 00:00:00.0286
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - BuildTopics.proj]
-Build started 1/28/2018 6:04:16 PM.
+Build started 2/2/2018 6:28:03 PM.
 Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
 BuildTopics:
-  BuildAssembler (v2017.12.30.0)
+  BuildAssembler (v2017.12.30.2)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Loading configuration...
@@ -559,13 +562,19 @@ BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.ConsoleLogO
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.ConsoleLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;param name=&quot;msg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.ConsoleLogOutput.Log(Furcadia.Logging.LogMessage)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.ConsoleLogOutput.Log(Furcadia.Logging.LogMessage)] Missing &lt;param name=&quot;logMsg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Logging.FileLogger] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogger.#ctor(Furcadia.Logging.Level)] Missing &lt;param name=&quot;level&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogger.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;param name=&quot;msg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogger.Log(Furcadia.Logging.LogMessage)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogger.Log(Furcadia.Logging.LogMessage)] Missing &lt;param name=&quot;logMsg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Logging.FileLogOutput] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.#ctor(Furcadia.Logging.Level)] Missing &lt;param name=&quot;level&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.BuildMessage(Furcadia.Logging.LogMessage@)] Missing &lt;param name=&quot;msg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.Equals(Furcadia.Logging.FileLogOutput)] Missing &lt;param name=&quot;other&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.Equals(System.Object)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.Equals(System.Object)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.Equals(System.Object)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.GetHashCode] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.FileLogOutput.GetHashCode] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Logging.ILogOutput] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.ILogOutput.Log(Furcadia.Logging.LogMessage)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.ILogOutput.Log(Furcadia.Logging.LogMessage)] Missing &lt;param name=&quot;logMsg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
@@ -643,18 +652,21 @@ BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.Logger.Warn
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.Logger.Warn``1(System.Object,System.String)] Missing &lt;param name=&quot;memberName&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Logging.Logger.WarningEnabled] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Logging.LogMessage] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)] Missing &lt;param name=&quot;other&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.From(Furcadia.Logging.Level,System.String,System.TimeSpan)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.From(Furcadia.Logging.Level,System.String,System.TimeSpan)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.From(Furcadia.Logging.Level,System.String,System.TimeSpan)] Missing &lt;param name=&quot;level&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.From(Furcadia.Logging.Level,System.String,System.TimeSpan)] Missing &lt;param name=&quot;msg&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.From(Furcadia.Logging.Level,System.String,System.TimeSpan)] Missing &lt;param name=&quot;expireDuration&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.GetHashCode] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.LogMessage.GetHashCode] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Logging.LogMessage.IsSpam] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Logging.LogMessage.Level] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Logging.LogMessage.message] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Logging.LogMessage.Thread] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Logging.LogMessage.TimeStamp] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ESentResolveReferenceLinksComponent: [T:Furcadia.Logging.MultiLogOutput] Unknown reference link target &#39;!:Monkeyspeak.Logging.ILogOutput&#39;. [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ESentResolveReferenceLinksComponent: [T:Furcadia.Logging.MultiLogOutput] Invalid reference link target &#39;!:Monkeyspeak.Logging.ILogOutput&#39;. [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.MultiLogOutput.#ctor(Furcadia.Logging.ILogOutput[])] Missing &lt;param name=&quot;outputs&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.MultiLogOutput.Add(Furcadia.Logging.ILogOutput[])] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Logging.MultiLogOutput.Add(Furcadia.Logging.ILogOutput[])] Missing &lt;param name=&quot;outputs&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
@@ -745,7 +757,6 @@ BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Badge
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Badges.NumToEnum``1(System.Int32)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Badges.NumToEnum``1(System.Int32)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Badges.NumToEnum``1(System.Int32)] Missing &lt;param name=&quot;number&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Dream.Equals(System.Object)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Furre.#ctor(System.Int32)] Missing &lt;param name=&quot;FurreID&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Furre.#ctor(System.Int32,System.String)] Missing &lt;param name=&quot;FurreID&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.DreamInfo.Furre.#ctor(System.Int32,System.String)] Missing &lt;param name=&quot;Name&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
@@ -893,8 +904,11 @@ BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Net.Web.IVariable.I
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Net.Web.IVariable.Name] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [P:Furcadia.Net.Web.IVariable.Value] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Net.Web.Variable] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Clone(System.Boolean)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Clone(System.Boolean)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.#ctor(System.String)] Missing &lt;param name=&quot;name&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.#ctor(System.String,System.Object)] Missing &lt;param name=&quot;name&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.#ctor(System.String,System.Object)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Clone] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Clone] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Equals(Furcadia.Net.Web.IVariable)] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Equals(Furcadia.Net.Web.IVariable)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.Variable.Equals(Furcadia.Net.Web.IVariable)] Missing &lt;param name=&quot;other&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
@@ -921,11 +935,8 @@ BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.VariableIsC
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.VariableIsConstantException.#ctor(System.String,System.Exception)] Missing &lt;param name=&quot;message&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.VariableIsConstantException.#ctor(System.String,System.Exception)] Missing &lt;param name=&quot;inner&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Net.Web.WebRequests] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)] Missing &lt;param name=&quot;PostData&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)] Missing &lt;param name=&quot;url&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.WebUtils.PrepWebData(System.Collections.Generic.List{Furcadia.Net.Web.IVariable})] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.WebUtils.PrepWebData(System.Collections.Generic.List{Furcadia.Net.Web.IVariable})] Missing &lt;returns&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Net.Web.WebUtils.PrepWebData(System.Collections.Generic.List{Furcadia.Net.Web.IVariable})] Missing &lt;param name=&quot;list&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [N:Furcadia.Text] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Text.Base220.#ctor(System.Int32)] Missing &lt;param name=&quot;n&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Text.Base220.#ctor(System.String)] Missing &lt;param name=&quot;s&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
@@ -1123,14 +1134,11 @@ BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Text.Base95.ToStrin
 BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Text.Base95.ToString(System.Int32)] Missing &lt;param name=&quot;nDigits&quot;/&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.Base95.Value] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.CookieToMeREGEX] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.DescFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.DiceFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.EmoteRegexFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.Iconfilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.NameFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.ShoutRegexFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.WhisperRegex] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.YouEatCookieFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.YouSayFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [F:Furcadia.Text.FurcadiaMarkup.YouShoutFilter] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [T:Furcadia.Text.IniParser] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
@@ -1155,8 +1163,8 @@ BuildAssembler : warning : ShowMissingComponent: [M:Furcadia.Utils.IOPermissions
 BuildAssembler : warning : ShowMissingComponent: [G:Furcadia.Net] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [G:Furcadia.Net.Utils] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [G:Furcadia.Drawing] Missing &lt;summary&gt; documentation [D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj]
-  Processed 1232 topic(s)
-  797 warning(s)
+  Processed 1248 topic(s)
+  802 warning(s)
   CopyFromIndexComponent: &quot;metadata&quot; in-memory cache entries used: 1 of 15.
   ResolveArtLinksComponent: Copying media files...
   ESentResolveReferenceLinksComponent: MSDN content ID ESENT local cache flushed 0 time(s).  Current ESENT local cache usage: 93 of 2500.
@@ -1166,11 +1174,11 @@ BuildAssembler : warning : ShowMissingComponent: [G:Furcadia.Drawing] Missing &l
   ESentCopyFromIndexComponent: &quot;comments&quot; highest ESENT local cache flush count: 0.  Highest ESENT current local cache usage: 23 of 2500.
   ESentCopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 1 of 30.
 Done Building Project &quot;D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\BuildTopics.proj&quot; (default targets).
-    Last step completed in 00:00:08.8390
+    Last step completed in 00:00:08.6267
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0090
+    Last step completed in 00:00:00.0085
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -1215,35 +1223,35 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; D:\ff3pp\Furcadia Frame Work for Third Party Programs\wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1970
+    Last step completed in 00:00:00.1962
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0015
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0010
+    Last step completed in 00:00:00.0015
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateMarkdownContent.proj]
   500 topics generated
   1000 topics generated
-  Finished generating 1232 topics
+  Finished generating 1247 topics
   Copying content to output folder...
   Copied 500 files
   Copied 1000 files
-  Finished copying 1278 files
-    Last step completed in 00:00:04.1891
+  Finished copying 1293 files
+    Last step completed in 00:00:04.0019
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.5556
+    Last step completed in 00:00:01.5583
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 1/28/2018 6:04:30 PM.  Total time: 00:00:20.7569
+Build completed successfully at 2/2/2018 6:28:17 PM.  Total time: 00:00:21.1814
 
 </buildStep>
 </shfbBuild>

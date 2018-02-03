@@ -1,60 +1,63 @@
-# LogMessage.Equals Method 
+# LogMessage.Equals Method (LogMessage)
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
-Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>, is equal to this instance.
+\[Missing <summary> documentation for "M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)"\]
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Logging">Furcadia.Logging</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Logging">Furcadia.Logging</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public override bool Equals(
-	Object obj
+public bool Equals(
+	LogMessage other
 )
 ```
 
 **VB**<br />
 ``` VB
-Public Overrides Function Equals ( 
-	obj As Object
+Public Function Equals ( 
+	other As LogMessage
 ) As Boolean
 ```
 
 **VB Usage**<br />
 ``` VB Usage
 Dim instance As LogMessage
-Dim obj As Object
+Dim other As LogMessage
 Dim returnValue As Boolean
 
-returnValue = instance.Equals(obj)
+returnValue = instance.Equals(other)
 ```
 
 **C++**<br />
 ``` C++
 public:
 virtual bool Equals(
-	Object^ obj
-) override
+	LogMessage other
+) sealed
 ```
 
 **F#**<br />
 ``` F#
 abstract Equals : 
-        obj : Object -> bool 
+        other : LogMessage -> bool 
 override Equals : 
-        obj : Object -> bool 
+        other : LogMessage -> bool 
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>obj</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> to compare with this instance.</dd></dl>
+&nbsp;<dl><dt>other</dt><dd>Type: <a href="T_Furcadia_Logging_LogMessage">Furcadia.Logging.LogMessage</a><br />\[Missing <param name="other"/> documentation for "M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)"\]</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is equal to this instance; otherwise, `false`.
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:Furcadia.Logging.LogMessage.Equals(Furcadia.Logging.LogMessage)"\]
+
+#### Implements
+<a href="http://msdn2.microsoft.com/en-us/library/ms131190" target="_blank">IEquatable(T).Equals(T)</a><br />
 
 ## See Also
 
 
 #### Reference
-<a href="T_Furcadia_Logging_LogMessage">LogMessage Structure</a><br /><a href="N_Furcadia_Logging">Furcadia.Logging Namespace</a><br />
+<a href="T_Furcadia_Logging_LogMessage">LogMessage Structure</a><br /><a href="Overload_Furcadia_Logging_LogMessage_Equals">Equals Overload</a><br /><a href="N_Furcadia_Logging">Furcadia.Logging Namespace</a><br />

@@ -1,9 +1,9 @@
 # WebRequests.SendPostRequest Method 
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
-Retriev Account information from the Furcadia Log-On server
+Sends the post data request to a web server.
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Web">Furcadia.Net.Web</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Web">Furcadia.Net.Web</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
@@ -52,10 +52,10 @@ static member SendPostRequest :
 
 
 #### Parameters
-&nbsp;<dl><dt>PostData</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="PostData"/> documentation for "M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)"\]</dd><dt>url</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="url"/> documentation for "M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>PostData</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The post data.</dd><dt>url</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The URL.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />Furcadia Account information including Characters and thier costumes
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />\[Missing <returns> documentation for "M:Furcadia.Net.Web.WebRequests.SendPostRequest(System.String,System.String)"\]
 
 ## See Also
 

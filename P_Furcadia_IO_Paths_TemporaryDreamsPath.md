@@ -5,7 +5,7 @@ Temporary dreams path - contains downloaded player dreams for subsequent loading
 
  Default: %ALLUSERSPROFILE%\Dragon's Eye Productions\Furcadia\Temporary Dreams
 
-**Namespace:**&nbsp;<a href="N_Furcadia_IO">Furcadia.IO</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_IO">Furcadia.IO</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

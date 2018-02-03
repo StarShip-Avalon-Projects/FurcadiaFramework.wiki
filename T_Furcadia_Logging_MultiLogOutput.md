@@ -6,7 +6,7 @@ Multi log output
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Furcadia.Logging.MultiLogOutput<br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Logging">Furcadia.Logging</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Logging">Furcadia.Logging</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
@@ -75,4 +75,4 @@ Returns a string that represents the current object.
 
 
 #### Reference
-<a href="N_Furcadia_Logging">Furcadia.Logging Namespace</a><br />[!:Monkeyspeak.Logging.ILogOutput]<br />
+<a href="N_Furcadia_Logging">Furcadia.Logging Namespace</a><br /><a href="T_Furcadia_Logging_ILogOutput">Furcadia.Logging.ILogOutput</a><br />

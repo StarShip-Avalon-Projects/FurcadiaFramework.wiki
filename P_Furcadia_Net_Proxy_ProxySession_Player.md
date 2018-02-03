@@ -3,25 +3,25 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 Current Triggering player
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public IFurre Player { get; }
+public Furre Player { get; }
 ```
 
 **VB**<br />
 ``` VB
-Public ReadOnly Property Player As IFurre
+Public ReadOnly Property Player As Furre
 	Get
 ```
 
 **VB Usage**<br />
 ``` VB Usage
 Dim instance As ProxySession
-Dim value As IFurre
+Dim value As Furre
 
 value = instance.Player
 
@@ -30,20 +30,20 @@ value = instance.Player
 **C++**<br />
 ``` C++
 public:
-property IFurre^ Player {
-	IFurre^ get ();
+property Furre^ Player {
+	Furre^ get ();
 }
 ```
 
 **F#**<br />
 ``` F#
-member Player : IFurre with get
+member Player : Furre with get
 
 ```
 
 
 #### Property Value
-Type: <a href="T_Furcadia_Net_DreamInfo_IFurre">IFurre</a>
+Type: <a href="T_Furcadia_Net_DreamInfo_Furre">Furre</a>
 
 ## See Also
 

@@ -3,7 +3,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 Tak a B220 encoded string representing the x,y coordinates and convert them to Furcadia (X,Y) Coordinates
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Drawing">Furcadia.Drawing</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Drawing">Furcadia.Drawing</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

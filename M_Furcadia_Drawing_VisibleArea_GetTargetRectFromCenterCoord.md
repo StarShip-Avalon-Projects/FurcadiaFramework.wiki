@@ -3,7 +3,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 Gets the target View area from the center coordinates, This is useful for finding the View area of the Connected Furre
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Drawing">Furcadia.Drawing</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Drawing">Furcadia.Drawing</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

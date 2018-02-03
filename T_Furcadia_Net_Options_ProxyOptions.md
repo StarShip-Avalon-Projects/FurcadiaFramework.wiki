@@ -6,7 +6,7 @@ Configuration options for NetProxy
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Furcadia_Net_Options_ClientOptions">Furcadia.Net.Options.ClientOptions</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Furcadia.Net.Options.ProxyOptions<br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Net_Options">Furcadia.Net.Options</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net_Options">Furcadia.Net.Options</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
@@ -64,7 +64,8 @@ Game server TCP Port
 Localhost TCP port</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_ProxyHost">ProxyHost</a></td><td>
 Host name or IP Address for the proxy server 
 
- Defaults to "localhost'</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_Standalone">Standalone</a></td><td>
+ Defaults to "localhost'</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_ResetSettingTime">ResetSettingTime</a></td><td>
+time delay to reset furcadia settings when the furcadia client is launched.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Options_ProxyOptions_Standalone">Standalone</a></td><td>
 Allow the connection to stay open after the client drops?</td></tr></table>&nbsp;
 <a href="#proxyoptions-class">Back to Top</a>
 

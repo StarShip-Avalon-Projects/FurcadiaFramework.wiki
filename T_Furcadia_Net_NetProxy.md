@@ -8,7 +8,7 @@ We don't have TLS/SSL handling here, so therefore, Furcadia Settings for this ar
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Furcadia.Net.NetProxy<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Furcadia_Net_Proxy_ProxySession">Furcadia.Net.Proxy.ProxySession</a><br />
-**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
@@ -69,10 +69,10 @@ Gets or sets the options.</td></tr></table>&nbsp;
 <a href="#netproxy-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_ClientDisconnect">ClientDisconnect</a></td><td>
-Disconnect from the Furcadia client</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_CloseClient">CloseClient</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Furcadia_Net_NetProxy_CloseFurcadiaClient">CloseFurcadiaClient</a></td><td>
 Disconnects the furcadia client and Closes the application</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_Connect">Connect</a></td><td>
-Connects to the Furcadia Server and starts the mini proxy.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_Disconnect">Disconnect</a></td><td>
+Connects to the Furcadia Server and starts the mini proxy.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_DisconnectClientStream">DisconnectClientStream</a></td><td>
+Disconnect from the Furcadia client</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_DisconnectServerAndClientStreams">DisconnectServerAndClientStreams</a></td><td>
 Disconnect from the Furcadia gameserver and Furcadia client</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_NetProxy_Dispose">Dispose</a></td><td>
 Releases all resources used by the NetProxy</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.

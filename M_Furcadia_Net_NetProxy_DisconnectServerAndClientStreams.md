@@ -1,39 +1,39 @@
-# NetProxy.Disconnect Method 
+# NetProxy.DisconnectServerAndClientStreams Method 
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
 Disconnect from the Furcadia gameserver and Furcadia client
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public virtual void Disconnect()
+public virtual void DisconnectServerAndClientStreams()
 ```
 
 **VB**<br />
 ``` VB
-Public Overridable Sub Disconnect
+Public Overridable Sub DisconnectServerAndClientStreams
 ```
 
 **VB Usage**<br />
 ``` VB Usage
 Dim instance As NetProxy
 
-instance.Disconnect()
+instance.DisconnectServerAndClientStreams()
 ```
 
 **C++**<br />
 ``` C++
 public:
-virtual void Disconnect()
+virtual void DisconnectServerAndClientStreams()
 ```
 
 **F#**<br />
 ``` F#
-abstract Disconnect : unit -> unit 
-override Disconnect : unit -> unit 
+abstract DisconnectServerAndClientStreams : unit -> unit 
+override DisconnectServerAndClientStreams : unit -> unit 
 ```
 
 

@@ -5,7 +5,7 @@ default Constructor
 <a href="T_Furcadia_Net_ConnectionPhase">error</a> and <a href="T_Furcadia_Net_ServerInstructionType">Unknown</a>
 
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Net">Furcadia.Net</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

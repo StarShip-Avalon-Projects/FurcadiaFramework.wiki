@@ -5,7 +5,7 @@ Portrait cache path - contains downloaded portraits and desctags cache for faste
 Default: %ALLUSERSPROFILE%\Dragon's Eye Productions\Furcadia\Portrait Cache
 
 
-**Namespace:**&nbsp;<a href="N_Furcadia_IO">Furcadia.IO</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_IO">Furcadia.IO</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 

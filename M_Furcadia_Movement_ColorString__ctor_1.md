@@ -3,7 +3,7 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 Constructor with <a href="T_Furcadia_Text_Base220">Base220</a> encoded ColorStrinhg
 
-**Namespace:**&nbsp;<a href="N_Furcadia_Movement">Furcadia.Movement</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 42
+**Namespace:**&nbsp;<a href="N_Furcadia_Movement">Furcadia.Movement</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
 
