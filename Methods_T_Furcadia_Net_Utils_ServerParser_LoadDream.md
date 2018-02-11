@@ -15,7 +15,9 @@ Serves as the default hash function.
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td>
 Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_LoadDream_ToString">ToString</a></td><td> (Overrides <a href="M_Furcadia_Net_Utils_ServerParser_BaseServerInstruction_ToString">BaseServerInstruction.ToString()</a>.)</td></tr></table>&nbsp;
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_LoadDream_ToString">ToString</a></td><td>
+Returns a <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> that represents this instance.
+ (Overrides <a href="M_Furcadia_Net_Utils_ServerParser_BaseServerInstruction_ToString">BaseServerInstruction.ToString()</a>.)</td></tr></table>&nbsp;
 <a href="#loaddream-methods">Back to Top</a>
 
 ## Extension Methods

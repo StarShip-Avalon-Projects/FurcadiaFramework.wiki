@@ -5,4 +5,4 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 
 ## Namespaces
-&nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="N_Furcadia_Net_Utils">Furcadia.Net.Utils</a></td><td></td></tr><tr><td><a href="N_Furcadia_Net_Utils_ServerObjects">Furcadia.Net.Utils.ServerObjects</a></td><td></td></tr><tr><td><a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser</a></td><td></td></tr></table>&nbsp;
+&nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="N_Furcadia_Net_Utils">Furcadia.Net.Utils</a></td><td></td></tr><tr><td><a href="N_Furcadia_Net_Utils_ChannelObjects">Furcadia.Net.Utils.ChannelObjects</a></td><td></td></tr><tr><td><a href="N_Furcadia_Net_Utils_ServerObjects">Furcadia.Net.Utils.ServerObjects</a></td><td></td></tr><tr><td><a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser</a></td><td></td></tr></table>&nbsp;

@@ -1,7 +1,7 @@
 # LoadDream.ToString Method 
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "M:Furcadia.Net.Utils.ServerParser.LoadDream.ToString"\]
+Returns a <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> that represents this instance.
 
 **Namespace:**&nbsp;<a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
@@ -39,7 +39,7 @@ override ToString : unit -> string
 
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />\[Missing <returns> documentation for "M:Furcadia.Net.Utils.ServerParser.LoadDream.ToString"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> that represents this instance.
 
 ## See Also
 

@@ -9,25 +9,26 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 **C#**<br />
 ``` C#
-protected event NetProxy.ActionDelegate ServerConnected
+public event NetProxy.ActionDelegate ServerConnected
 ```
 
 **VB**<br />
 ``` VB
-Protected Event ServerConnected As NetProxy.ActionDelegate
+Public Event ServerConnected As NetProxy.ActionDelegate
 ```
 
 **VB Usage**<br />
 ``` VB Usage
+Dim instance As NetProxy
 Dim handler As NetProxy.ActionDelegate
 
-AddHandler Me.ServerConnected, handler
+AddHandler instance.ServerConnected, handler
 
 ```
 
 **C++**<br />
 ``` C++
-protected:
+public:
  event NetProxy.ActionDelegate^ ServerConnected {
 	void add (NetProxy.ActionDelegate^ value);
 	void remove (NetProxy.ActionDelegate^ value);

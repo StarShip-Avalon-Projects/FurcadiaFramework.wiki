@@ -5,7 +5,7 @@ Base Server Instruction object for Channel Processing
 
 
 ## Inheritance Hierarchy
-<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ServerParser_BaseServerInstruction">Furcadia.Net.Utils.ServerParser.BaseServerInstruction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Furcadia.Net.Utils.ServerParser.ChannelObject<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ServerParser_DiceRolls">Furcadia.Net.Utils.ServerParser.DiceRolls</a><br />
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ServerParser_BaseServerInstruction">Furcadia.Net.Utils.ServerParser.BaseServerInstruction</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Furcadia.Net.Utils.ServerParser.ChannelObject<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ChannelObjects_QueryChannelObject">Furcadia.Net.Utils.ChannelObjects.QueryChannelObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Furcadia_Net_Utils_ServerParser_DiceRolls">Furcadia.Net.Utils.ServerParser.DiceRolls</a><br />
 **Namespace:**&nbsp;<a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 
 ## Syntax
@@ -43,7 +43,8 @@ The ChannelObject type exposes the following members.
 
 
 ## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_ChannelObject__ctor">ChannelObject</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_ChannelObject__ctor">ChannelObject(String)</a></td><td>
+Initializes a new instance of the ChannelObject class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_ChannelObject__ctor_1">ChannelObject(String, Furre)</a></td><td>
 Initializes a new instance of the ChannelObject class</td></tr></table>&nbsp;
 <a href="#channelobject-class">Back to Top</a>
 

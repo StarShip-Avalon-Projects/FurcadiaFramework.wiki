@@ -85,7 +85,7 @@ Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/
 <a href="#furre-class">Back to Top</a>
 
 ## Operators
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Furcadia_Net_DreamInfo_Furre_op_Equality">Equality</a></td><td></td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Furcadia_Net_DreamInfo_Furre_op_Inequality">Inequality</a></td><td></td></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Furcadia_Net_DreamInfo_Furre_op_Equality">Equality</a></td><td></td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Furcadia_Net_DreamInfo_Furre_op_Implicit">Implicit(Regex to Furre)</a></td><td /></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Furcadia_Net_DreamInfo_Furre_op_Inequality">Inequality</a></td><td></td></tr></table>&nbsp;
 <a href="#furre-class">Back to Top</a>
 
 ## Extension Methods

@@ -19,12 +19,12 @@ This stuff is still in the planning stages. Any questions or Comments are welcom
 
 **C#**<br />
 ``` C#
-public const string FontChannelFilter = "^<font color='([^']*?)'>(<img src='(fsh://system.fsh:([^']*)|http://apollo.furcadia.com/cache/(.*?))' (alt='(.*?)' )?/>)?(<channel name='(.*?)' />)?(.*?)</font>$"
+public const string FontChannelFilter = "^<font color=['|\"](.*?)['|\"]>(<img src='(fsh://system.fsh:([^']*)|http://apollo.furcadia.com/cache/(.*?))' (alt='(.*?)' )?/>)?(<channel name='(.*?)' />)?(.*?)</font>$"
 ```
 
 **VB**<br />
 ``` VB
-Public Const FontChannelFilter As String = "^<font color='([^']*?)'>(<img src='(fsh://system.fsh:([^']*)|http://apollo.furcadia.com/cache/(.*?))' (alt='(.*?)' )?/>)?(<channel name='(.*?)' />)?(.*?)</font>$"
+Public Const FontChannelFilter As String = "^<font color=['|\"](.*?)['|\"]>(<img src='(fsh://system.fsh:([^']*)|http://apollo.furcadia.com/cache/(.*?))' (alt='(.*?)' )?/>)?(<channel name='(.*?)' />)?(.*?)</font>$"
 ```
 
 **VB Usage**<br />
@@ -38,7 +38,7 @@ value = FurcadiaMarkup.FontChannelFilter
 **C++**<br />
 ``` C++
 public:
-literal String^ FontChannelFilter = "^<font color='([^']*?)'>(<img src='(fsh://system.fsh:([^']*)|http://apollo.furcadia.com/cache/(.*?))' (alt='(.*?)' )?/>)?(<channel name='(.*?)' />)?(.*?)</font>$"
+literal String^ FontChannelFilter = "^<font color=['|\"](.*?)['|\"]>(<img src='(fsh://system.fsh:([^']*)|http://apollo.furcadia.com/cache/(.*?))' (alt='(.*?)' )?/>)?(<channel name='(.*?)' />)?(.*?)</font>$"
 ```
 
 **F#**<br />

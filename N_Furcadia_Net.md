@@ -12,8 +12,7 @@ Furcadia base proxy connect between Client and Server. This is a low level class
 We don't have TLS/SSL handling here, so therefore, Furcadia Settings for this are disabled</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Net_NetProxyException">NetProxyException</a></td><td>
 Desctiption of NetProxyException.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Net_NetServerEventArgs">NetServerEventArgs</a></td><td>
 Game Server Status Event Arguments</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Net_ParseChannelArgs">ParseChannelArgs</a></td><td>
-Parse Server Instruction set</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Net_ParseServerArgs">ParseServerArgs</a></td><td>
-Parse Server Instruction set</td></tr></table>
+Parse Server Instruction set</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Furcadia_Net_ParseServerArgs">ParseServerArgs</a></td><td></td></tr></table>
 
 ## Interfaces
 &nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_Furcadia_Net_INetMessage">INetMessage</a></td><td></td></tr></table>

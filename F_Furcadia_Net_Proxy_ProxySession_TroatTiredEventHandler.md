@@ -1,7 +1,7 @@
 # ProxySession.TroatTiredEventHandler Field
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
-\[Missing <summary> documentation for "F:Furcadia.Net.Proxy.ProxySession.TroatTiredEventHandler"\]
+The troat tired event handler
 
 **Namespace:**&nbsp;<a href="N_Furcadia_Net_Proxy">Furcadia.Net.Proxy</a><br />**Assembly:**&nbsp;FurcadiaLib (in FurcadiaLib.dll) Version: 2.19.PreAlpha 43
 

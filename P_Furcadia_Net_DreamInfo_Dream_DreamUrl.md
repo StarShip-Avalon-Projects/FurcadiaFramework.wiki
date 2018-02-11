@@ -1,4 +1,4 @@
-# Dream.URL Property 
+# Dream.DreamUrl Property 
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
 Dreams full Furcadia Drean URL 
@@ -11,12 +11,12 @@ IE: 'fdl furc://DreamOwner:DreamTitle/EntryCode#
 
 **C#**<br />
 ``` C#
-public string URL { get; }
+public string DreamUrl { get; }
 ```
 
 **VB**<br />
 ``` VB
-Public ReadOnly Property URL As String
+Public ReadOnly Property DreamUrl As String
 	Get
 ```
 
@@ -25,21 +25,21 @@ Public ReadOnly Property URL As String
 Dim instance As Dream
 Dim value As String
 
-value = instance.URL
+value = instance.DreamUrl
 
 ```
 
 **C++**<br />
 ``` C++
 public:
-property String^ URL {
+property String^ DreamUrl {
 	String^ get ();
 }
 ```
 
 **F#**<br />
 ``` F#
-member URL : string with get
+member DreamUrl : string with get
 
 ```
 

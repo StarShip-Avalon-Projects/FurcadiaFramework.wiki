@@ -1,4 +1,4 @@
-# ChannelObject Constructor 
+# ChannelObject Constructor (String)
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
 Initializes a new instance of the <a href="T_Furcadia_Net_Utils_ServerParser_ChannelObject">ChannelObject</a> class
@@ -50,4 +50,4 @@ new :
 
 
 #### Reference
-<a href="T_Furcadia_Net_Utils_ServerParser_ChannelObject">ChannelObject Class</a><br /><a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser Namespace</a><br />
+<a href="T_Furcadia_Net_Utils_ServerParser_ChannelObject">ChannelObject Class</a><br /><a href="Overload_Furcadia_Net_Utils_ServerParser_ChannelObject__ctor">ChannelObject Overload</a><br /><a href="N_Furcadia_Net_Utils_ServerParser">Furcadia.Net.Utils.ServerParser Namespace</a><br />

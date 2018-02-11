@@ -1,7 +1,7 @@
 # ParseServerArgs Class
 This stuff is still in the planning stages. Any questions or Comments are welcome. _**\[This is preliminary documentation and is subject to change.\]**_
 
-Parse Server Instruction set
+\[Missing <summary> documentation for "T:Furcadia.Net.ParseServerArgs"\]
 
 
 ## Inheritance Hierarchy
@@ -82,4 +82,4 @@ Returns a <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_b
 
 
 #### Reference
-<a href="N_Furcadia_Net">Furcadia.Net Namespace</a><br />
+<a href="N_Furcadia_Net">Furcadia.Net Namespace</a><br /><a href="http://msdn2.microsoft.com/en-us/library/118wxtk3" target="_blank">System.EventArgs</a><br />

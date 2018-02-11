@@ -10,8 +10,7 @@ Gets the banish list.</td></tr><tr><td>![Public property](media/pubproperty.gif 
 Current Name for Banish Operations 
 We mirror Furcadia's Banish system for efficiency</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_BufferCapacity">BufferCapacity</a></td><td>
 Gets the buffer capacity.
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_Channel">Channel</a></td><td>
-Channel name?</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ClientConnectPhase">ClientConnectPhase</a></td><td>
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ClientConnectPhase">ClientConnectPhase</a></td><td>
 Current Connection Phase</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ClientStatus">ClientStatus</a></td><td>
 Client Connection status</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ConnectedFurre">ConnectedFurre</a></td><td>
 Connected Furre (Who we are)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_CurrentConnectionAttempt">CurrentConnectionAttempt</a></td><td>
@@ -21,7 +20,7 @@ Current Dream Information with Furre List</td></tr><tr><td>![Public property](me
 Encodig 
 
  DEFAULT: Windows 1252
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ErrorMsg">ErrorMsg</a></td><td></td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ErrorNum">ErrorNum</a></td><td></td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_FurcadiaClientIsRunning">FurcadiaClientIsRunning</a></td><td>
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_FurcadiaClientIsRunning">FurcadiaClientIsRunning</a></td><td>
 Gets a value indicating whether [the Furcadia lient is a running process].
  (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_FurcadiaProcessID">FurcadiaProcessID</a></td><td>
 Gets the furcadia process identifier.

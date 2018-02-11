@@ -66,8 +66,7 @@ Gets the banish list.</td></tr><tr><td>![Public property](media/pubproperty.gif 
 Current Name for Banish Operations 
 We mirror Furcadia's Banish system for efficiency</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_BufferCapacity">BufferCapacity</a></td><td>
 Gets the buffer capacity.
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_Channel">Channel</a></td><td>
-Channel name?</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ClientConnectPhase">ClientConnectPhase</a></td><td>
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ClientConnectPhase">ClientConnectPhase</a></td><td>
 Current Connection Phase</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ClientStatus">ClientStatus</a></td><td>
 Client Connection status</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ConnectedFurre">ConnectedFurre</a></td><td>
 Connected Furre (Who we are)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_CurrentConnectionAttempt">CurrentConnectionAttempt</a></td><td>
@@ -77,7 +76,7 @@ Current Dream Information with Furre List</td></tr><tr><td>![Public property](me
 Encodig 
 
  DEFAULT: Windows 1252
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ErrorMsg">ErrorMsg</a></td><td></td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_Proxy_ProxySession_ErrorNum">ErrorNum</a></td><td></td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_FurcadiaClientIsRunning">FurcadiaClientIsRunning</a></td><td>
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_FurcadiaClientIsRunning">FurcadiaClientIsRunning</a></td><td>
 Gets a value indicating whether [the Furcadia lient is a running process].
  (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Furcadia_Net_NetProxy_FurcadiaProcessID">FurcadiaProcessID</a></td><td>
 Gets the furcadia process identifier.
@@ -154,7 +153,7 @@ Occurs when the furcadia client exits.
 Track the Furcadia Client status</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_Error">Error</a></td><td>
 This is triggered when a handled Exception is thrown.
  (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_Proxy_ProxySession_ProcessServerChannelData">ProcessServerChannelData</a></td><td>
-Process Display Text and Channels</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_Proxy_ProxySession_ProcessServerInstruction">ProcessServerInstruction</a></td><td></td></tr><tr><td>![Protected event](media/protevent.gif "Protected event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerConnected">ServerConnected</a></td><td> (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_Proxy_ProxySession_ServerData2">ServerData2</a></td><td>
+Process Display Text and Channels</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_Proxy_ProxySession_ProcessServerInstruction">ProcessServerInstruction</a></td><td></td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerConnected">ServerConnected</a></td><td> (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_Proxy_ProxySession_ServerData2">ServerData2</a></td><td>
 This is triggered when the Server sends data to the client. Doesn't expect a return value.
  (Overrides <a href="E_Furcadia_Net_NetProxy_ServerData2">NetProxy.ServerData2</a>.)</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerDisconnected">ServerDisconnected</a></td><td>
 This is triggered when the Server Disconnects
@@ -165,7 +164,8 @@ Track the Server Status</td></tr></table>&nbsp;
 ## Fields
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_Furcadia_Net_NetProxy_FurcadiaUtilities">FurcadiaUtilities</a></td><td>
 Furcadia Utilities
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_Repq">Repq</a></td><td></td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_TroatTiredEventHandler">TroatTiredEventHandler</a></td><td /></tr></table>&nbsp;
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_Repq">Repq</a></td><td></td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_TroatTiredEventHandler">TroatTiredEventHandler</a></td><td>
+The troat tired event handler</td></tr></table>&nbsp;
 <a href="#proxysession-class">Back to Top</a>
 
 ## Extension Methods

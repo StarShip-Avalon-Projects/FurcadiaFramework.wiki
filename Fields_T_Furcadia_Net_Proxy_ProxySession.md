@@ -7,7 +7,8 @@ The <a href="T_Furcadia_Net_Proxy_ProxySession">ProxySession</a> type exposes th
 ## Fields
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td><a href="F_Furcadia_Net_NetProxy_FurcadiaUtilities">FurcadiaUtilities</a></td><td>
 Furcadia Utilities
- (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_Repq">Repq</a></td><td></td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_TroatTiredEventHandler">TroatTiredEventHandler</a></td><td /></tr></table>&nbsp;
+ (Inherited from <a href="T_Furcadia_Net_NetProxy">NetProxy</a>.)</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_Repq">Repq</a></td><td></td></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_Furcadia_Net_Proxy_ProxySession_TroatTiredEventHandler">TroatTiredEventHandler</a></td><td>
+The troat tired event handler</td></tr></table>&nbsp;
 <a href="#proxysession-fields">Back to Top</a>
 
 ## See Also

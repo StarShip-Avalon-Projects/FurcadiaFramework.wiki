@@ -95,7 +95,7 @@ Returns a string that represents the current object.
 This is triggered when the Client sends data to the server. Expects a return value.</td></tr><tr><td>![Protected event](media/protevent.gif "Protected event")</td><td><a href="E_Furcadia_Net_NetProxy_ClientDisconnected">ClientDisconnected</a></td><td>
 This is triggered when the Client Disconnects</td></tr><tr><td>![Protected event](media/protevent.gif "Protected event")</td><td><a href="E_Furcadia_Net_NetProxy_ClientExited">ClientExited</a></td><td>
 Occurs when the furcadia client exits.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_Error">Error</a></td><td>
-This is triggered when a handled Exception is thrown.</td></tr><tr><td>![Protected event](media/protevent.gif "Protected event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerConnected">ServerConnected</a></td><td /></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerData2">ServerData2</a></td><td>
+This is triggered when a handled Exception is thrown.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerConnected">ServerConnected</a></td><td /></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerData2">ServerData2</a></td><td>
 This is triggered when the Server sends data to the client. Doesn't expect a return value.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")</td><td><a href="E_Furcadia_Net_NetProxy_ServerDisconnected">ServerDisconnected</a></td><td>
 This is triggered when the Server Disconnects</td></tr></table>&nbsp;
 <a href="#netproxy-class">Back to Top</a>

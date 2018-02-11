@@ -48,8 +48,8 @@ The ParseChannelArgs type exposes the following members.
 
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_ParseChannelArgs__ctor">ParseChannelArgs()</a></td><td>
-Initializes a new instance of the ParseChannelArgs class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_ParseChannelArgs__ctor_1">ParseChannelArgs(ServerInstructionType, ConnectionPhase)</a></td><td>
-Initializes a new instance of the ParseChannelArgs class</td></tr></table>&nbsp;
+Initializes a new instance of the ParseChannelArgs class.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_ParseChannelArgs__ctor_1">ParseChannelArgs(String)</a></td><td>
+Initializes a new instance of the ParseChannelArgs class.</td></tr></table>&nbsp;
 <a href="#parsechannelargs-class">Back to Top</a>
 
 ## Properties

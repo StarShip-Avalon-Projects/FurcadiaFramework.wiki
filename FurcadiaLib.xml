@@ -4887,8 +4887,8 @@
     </member>
     <member name="M:Furcadia.Net.NetServerEventArgs.#ctor">
       <summary>
-            default Constructor
-            <para><see cref="F:Furcadia.Net.ConnectionPhase.error" /> and <see cref="F:Furcadia.Net.ServerInstructionType.Unknown" /></para></summary>
+            Initializes a new instance of the <see cref="T:Furcadia.Net.NetServerEventArgs" /> class.
+            </summary>
     </member>
     <member name="M:Furcadia.Net.NetServerEventArgs.#ctor(Furcadia.Net.ConnectionPhase,Furcadia.Net.ServerInstructionType)">
       <summary>
@@ -4917,39 +4917,14 @@
     </member>
     <member name="M:Furcadia.Net.ParseChannelArgs.#ctor">
       <summary>
-        <markup>
-          <include item="SMCAutoDocConstructor">
-            <parameter>Furcadia.Net.ParseChannelArgs</parameter>
-          </include>
-        </markup>
-      </summary>
+            Initializes a new instance of the <see cref="T:Furcadia.Net.ParseChannelArgs" /> class.
+            </summary>
     </member>
-    <member name="M:Furcadia.Net.ParseChannelArgs.#ctor(Furcadia.Net.ServerInstructionType,Furcadia.Net.ConnectionPhase)">
+    <member name="M:Furcadia.Net.ParseChannelArgs.#ctor(System.String)">
       <summary>
-        <markup>
-          <include item="SMCAutoDocConstructor">
-            <parameter>Furcadia.Net.ParseChannelArgs</parameter>
-          </include>
-        </markup>
-      </summary>
-      <param name="ServerInstruction">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>ServerInstruction</parameter>
-            <parameter>M:Furcadia.Net.ParseChannelArgs.#ctor(Furcadia.Net.ServerInstructionType,Furcadia.Net.ConnectionPhase)</parameter>
-          </include>
-        </markup>
-      </param>
-      <param name="phase">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>phase</parameter>
-            <parameter>M:Furcadia.Net.ParseChannelArgs.#ctor(Furcadia.Net.ServerInstructionType,Furcadia.Net.ConnectionPhase)</parameter>
-          </include>
-        </markup>
-      </param>
+            Initializes a new instance of the <see cref="T:Furcadia.Net.ParseChannelArgs" /> class.
+            </summary>
+      <param name="ServerInstruction">The server instruction.</param>
     </member>
     <member name="P:Furcadia.Net.ParseChannelArgs.Channel">
       <summary>
@@ -4958,8 +4933,13 @@
     </member>
     <member name="T:Furcadia.Net.ParseServerArgs">
       <summary>
-            Parse Server Instruction set
-            </summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>T:Furcadia.Net.ParseServerArgs</parameter>
+          </include>
+        </markup>
+      </summary>
     </member>
     <member name="M:Furcadia.Net.ParseServerArgs.#ctor">
       <summary>
@@ -5760,6 +5740,13 @@
             Dreams uploader character
             </summary>
     </member>
+    <member name="P:Furcadia.Net.DreamInfo.Dream.DreamUrl">
+      <summary>
+            Dreams full Furcadia Drean URL
+            <para>
+            IE: 'fdl furc://DreamOwner:DreamTitle/EntryCode#
+            </para></summary>
+    </member>
     <member name="M:Furcadia.Net.DreamInfo.Dream.Equals(System.Object)">
       <summary>
             Determines whether the specified <see cref="T:System.Object" />, is equal to this instance.
@@ -5858,13 +5845,6 @@
       <returns>
             A <see cref="T:System.String" /> that represents this instance.
             </returns>
-    </member>
-    <member name="P:Furcadia.Net.DreamInfo.Dream.URL">
-      <summary>
-            Dreams full Furcadia Drean URL
-            <para>
-            IE: 'fdl furc://DreamOwner:DreamTitle/EntryCode#
-            </para></summary>
     </member>
     <member name="T:Furcadia.Net.DreamInfo.Furre">
       <summary>
@@ -6131,6 +6111,33 @@
           <include item="SMCMissingTag">
             <parameter>returns</parameter>
             <parameter>M:Furcadia.Net.DreamInfo.Furre.op_Equality(Furcadia.Net.DreamInfo.Furre,Furcadia.Net.DreamInfo.IFurre)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:Furcadia.Net.DreamInfo.Furre.op_Implicit(System.Text.RegularExpressions.Regex)~Furcadia.Net.DreamInfo.Furre">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>M:Furcadia.Net.DreamInfo.Furre.op_Implicit(System.Text.RegularExpressions.Regex)~Furcadia.Net.DreamInfo.Furre</parameter>
+          </include>
+        </markup>
+      </summary>
+      <param name="v">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>v</parameter>
+            <parameter>M:Furcadia.Net.DreamInfo.Furre.op_Implicit(System.Text.RegularExpressions.Regex)~Furcadia.Net.DreamInfo.Furre</parameter>
+          </include>
+        </markup>
+      </param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Furcadia.Net.DreamInfo.Furre.op_Implicit(System.Text.RegularExpressions.Regex)~Furcadia.Net.DreamInfo.Furre</parameter>
           </include>
         </markup>
       </returns>
@@ -7271,11 +7278,6 @@
             We mirror Furcadia's Banish system for efficiency
             </para></summary>
     </member>
-    <member name="P:Furcadia.Net.Proxy.ProxySession.Channel">
-      <summary>
-            Channel name?
-            </summary>
-    </member>
     <member name="P:Furcadia.Net.Proxy.ProxySession.ClientConnectPhase">
       <summary>
             Current Connection Phase
@@ -7324,26 +7326,6 @@
       <summary>
             Current Dream Information with Furre List
             </summary>
-    </member>
-    <member name="P:Furcadia.Net.Proxy.ProxySession.ErrorMsg">
-      <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>P:Furcadia.Net.Proxy.ProxySession.ErrorMsg</parameter>
-          </include>
-        </markup>
-      </summary>
-    </member>
-    <member name="P:Furcadia.Net.Proxy.ProxySession.ErrorNum">
-      <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>P:Furcadia.Net.Proxy.ProxySession.ErrorNum</parameter>
-          </include>
-        </markup>
-      </summary>
     </member>
     <member name="M:Furcadia.Net.Proxy.ProxySession.GetEnumInt``1(``0)">
       <summary>
@@ -7575,13 +7557,8 @@
     </member>
     <member name="F:Furcadia.Net.Proxy.ProxySession.TroatTiredEventHandler">
       <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>F:Furcadia.Net.Proxy.ProxySession.TroatTiredEventHandler</parameter>
-          </include>
-        </markup>
-      </summary>
+            The troat tired event handler
+            </summary>
     </member>
     <member name="T:Furcadia.Net.Proxy.ProxySession.ClientStatusChangedEventHandler">
       <summary>
@@ -7929,6 +7906,64 @@
             Windows 32 Registry path
             </summary>
     </member>
+    <member name="T:Furcadia.Net.Utils.ChannelObjects.QueryChannelObject">
+      <summary>
+            Query Commands
+            </summary>
+    </member>
+    <member name="M:Furcadia.Net.Utils.ChannelObjects.QueryChannelObject.#ctor(System.String)">
+      <summary>
+            Initializes a new instance of the <see cref="T:Furcadia.Net.Utils.ChannelObjects.QueryChannelObject" /> class.
+            </summary>
+      <param name="ServerInstruction"></param>
+    </member>
+    <member name="M:Furcadia.Net.Utils.ChannelObjects.QueryChannelObject.#ctor(System.String,Furcadia.Net.DreamInfo.Furre)">
+      <summary>
+            Initializes a new instance of the <see cref="T:Furcadia.Net.Utils.ChannelObjects.QueryChannelObject" /> class.
+            </summary>
+      <param name="ServerInstruction">The server instruction.</param>
+      <param name="Furr">The furr.</param>
+    </member>
+    <member name="P:Furcadia.Net.Utils.ChannelObjects.QueryChannelObject.Query">
+      <summary>
+            Gets the query command type.
+            </summary>
+    </member>
+    <member name="T:Furcadia.Net.Utils.ChannelObjects.QueryType">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>T:Furcadia.Net.Utils.ChannelObjects.QueryType</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="F:Furcadia.Net.Utils.ChannelObjects.QueryType.join">
+      <summary>
+            Join your company
+            </summary>
+    </member>
+    <member name="F:Furcadia.Net.Utils.ChannelObjects.QueryType.summon">
+      <summary>
+            Summon yo to ...
+            </summary>
+    </member>
+    <member name="F:Furcadia.Net.Utils.ChannelObjects.QueryType.lead">
+      <summary>
+            yead you too...
+            </summary>
+    </member>
+    <member name="F:Furcadia.Net.Utils.ChannelObjects.QueryType.follow">
+      <summary>
+            Follow you
+            </summary>
+    </member>
+    <member name="F:Furcadia.Net.Utils.ChannelObjects.QueryType.cuddle">
+      <summary>
+            cubble with you
+            </summary>
+    </member>
     <member name="T:Furcadia.Net.Utils.ServerObjects.DataObject">
       <summary>
             Base object fo sharing custom data for server instructions
@@ -8062,6 +8097,33 @@
         </markup>
       </param>
     </member>
+    <member name="M:Furcadia.Net.Utils.ServerParser.ChannelObject.#ctor(System.String,Furcadia.Net.DreamInfo.Furre)">
+      <summary>
+        <markup>
+          <include item="SMCAutoDocConstructor">
+            <parameter>Furcadia.Net.Utils.ServerParser.ChannelObject</parameter>
+          </include>
+        </markup>
+      </summary>
+      <param name="ServerInstruction">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>ServerInstruction</parameter>
+            <parameter>M:Furcadia.Net.Utils.ServerParser.ChannelObject.#ctor(System.String,Furcadia.Net.DreamInfo.Furre)</parameter>
+          </include>
+        </markup>
+      </param>
+      <param name="Furr">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>Furr</parameter>
+            <parameter>M:Furcadia.Net.Utils.ServerParser.ChannelObject.#ctor(System.String,Furcadia.Net.DreamInfo.Furre)</parameter>
+          </include>
+        </markup>
+      </param>
+    </member>
     <member name="P:Furcadia.Net.Utils.ServerParser.ChannelObject.ChannelText">
       <summary>
             Raw unformatted channel text
@@ -8124,15 +8186,6 @@
              </para><para>
              Respond with client command when furcadia client is not available "vasecodegamma"
              </para></summary>
-    </member>
-    <member name="M:Furcadia.Net.Utils.ServerParser.DreamBookmark.#ctor">
-      <summary>
-        <markup>
-          <include item="SMCAutoDocConstructor">
-            <parameter>Furcadia.Net.Utils.ServerParser.DreamBookmark</parameter>
-          </include>
-        </markup>
-      </summary>
     </member>
     <member name="M:Furcadia.Net.Utils.ServerParser.DreamBookmark.#ctor(System.String)">
       <summary>
@@ -8243,21 +8296,12 @@
     </member>
     <member name="M:Furcadia.Net.Utils.ServerParser.LoadDream.ToString">
       <summary>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>summary</parameter>
-            <parameter>M:Furcadia.Net.Utils.ServerParser.LoadDream.ToString</parameter>
-          </include>
-        </markup>
-      </summary>
+            Returns a <see cref="T:System.String" /> that
+            represents this instance.
+            </summary>
       <returns>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>returns</parameter>
-            <parameter>M:Furcadia.Net.Utils.ServerParser.LoadDream.ToString</parameter>
-          </include>
-        </markup>
-      </returns>
+            A <see cref="T:System.String" /> that represents this instance.
+            </returns>
     </member>
     <member name="T:Furcadia.Net.Utils.ServerParser.MoveFurre">
       <summary>
@@ -10795,6 +10839,16 @@
             <para>
             &lt;channel name='@channelName' / &gt;
             </para></summary>
+    </member>
+    <member name="F:Furcadia.Text.FurcadiaMarkup.ChannelRegex">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>F:Furcadia.Text.FurcadiaMarkup.ChannelRegex</parameter>
+          </include>
+        </markup>
+      </summary>
     </member>
     <member name="M:Furcadia.Text.FurcadiaMarkup.ChannelTag(System.String@,System.String)">
       <summary>

@@ -9,14 +9,13 @@ Active Triggering avatar
 
 **C#**<br />
 ``` C#
-public Furre Player { get; set; }
+public Furre Player { get; }
 ```
 
 **VB**<br />
 ``` VB
-Public Property Player As Furre
+Public ReadOnly Property Player As Furre
 	Get
-	Set
 ```
 
 **VB Usage**<br />
@@ -26,7 +25,6 @@ Dim value As Furre
 
 value = instance.Player
 
-instance.Player = value
 ```
 
 **C++**<br />
@@ -34,13 +32,12 @@ instance.Player = value
 public:
 property Furre^ Player {
 	Furre^ get ();
-	void set (Furre^ value);
 }
 ```
 
 **F#**<br />
 ``` F#
-member Player : Furre with get, set
+member Player : Furre with get
 
 ```
 

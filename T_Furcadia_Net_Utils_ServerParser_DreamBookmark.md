@@ -51,8 +51,7 @@ The DreamBookmark type exposes the following members.
 
 
 ## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_DreamBookmark__ctor">DreamBookmark()</a></td><td>
-Initializes a new instance of the DreamBookmark class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_DreamBookmark__ctor_1">DreamBookmark(String)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Furcadia_Net_Utils_ServerParser_DreamBookmark__ctor">DreamBookmark</a></td><td>
 Constructor with Dream Data definitions</td></tr></table>&nbsp;
 <a href="#dreambookmark-class">Back to Top</a>
 
